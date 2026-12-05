@@ -25,7 +25,7 @@ directories = "6.0.0"
 # checks it). `accesskit` is the support of the screen readers; on Linux it brings the D-Bus
 # crates (zbus, atspi). `default_fonts` until the application embeds its own.
 eframe = { version = "0.37", default-features = false, features = ["accesskit", "clipboard", "default_fonts", "glow", "persistence", "x11"] }
-egui = { version = "0.37", default-features = false }
+egui = { version = "0.38", default-features = false }
 fluent-bundle = "0.16"
 log = "0.4"
 serde = { version = "1.0.229", features = ["derive"] }
